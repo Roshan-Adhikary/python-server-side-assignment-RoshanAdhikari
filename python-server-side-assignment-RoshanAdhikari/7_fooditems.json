@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Rice",
+        "price": 80,
+        "quantity": 50
+    },
+    {
+        "name": "Wheat Flour",
+        "price": 70,
+        "quantity": 40
+    },
+    {
+        "name": "Cooking Oil",
+        "price": 220,
+        "quantity": 25
+    },
+    {
+        "name": "Sugar",
+        "price": 110,
+        "quantity": 30
+    },
+    {
+        "name": "Salt",
+        "price": 25,
+        "quantity": 60
+    },
+    {
+        "name": "Milk",
+        "price": 95,
+        "quantity": 20
+    },
+    {
+        "name": "Eggs",
+        "price": 15,
+        "quantity": 120
+    },
+    {
+        "name": "Bread",
+        "price": 50,
+        "quantity": 35
+    },
+    {
+        "name": "Tea",
+        "price": 180,
+        "quantity": 15
+    },
+    {
+        "name": "Coffee",
+        "price": 350,
+        "quantity": 10
+    },
+    {
+        "name": "Biscuits",
+        "price": 40,
+        "quantity": 80
+    },
+    {
+        "name": "Noodles",
+        "price": 35,
+        "quantity": 100
+    }
+]
